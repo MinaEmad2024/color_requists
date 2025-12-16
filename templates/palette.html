@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+<!--Don't forget your import here-->
+{% block title %} Color Palette {% endblock %}
+
+{% block content %}
+<div class="jumbotron text-center">
+  <div class="container">
+        <h1> Selected Image</h1>
+        <hr class="my-4">
+  </div>
+</div>
+<div class="jumbotron text-center">
+  <div class="container">
+      <img src="{{path}}" alt="No Photo is selected ">
+  </div>
+</div>
+<br><br><br><br>
+<hr class="my-4">
+<div>
+  <div class="container">
+    <h2> The colors found in the above Image </h2>
+
+      {% for x in colorX %}
+        <p style="background-color:rgb({{ x | join(',') }})"> {{x}} </p>
+      {%endfor%}
+
+  </div>
+</div>
+
+
+{% endblock %}

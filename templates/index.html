@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}Mina Color Pallete{% endblock %}
+
+{% block content %}
+
+<div class="jumbotronX text-center" style="background-image: url('https://thumbs.dreamstime.com/z/hong-kong-city-skyline-color-panorama-vector-illustration-white-background-44170355.jpg');">
+  <div class="container">
+    <h1 class="display-4" style="color: blue;">Pallette Panorama</h1>
+  </div>
+</div>
+
+<div class="jumbotron text-center">
+    <div class="container">
+        <p class="lead">Want to work in a cafe but need power and wifi?</p>
+        <hr class="my-4">
+        <p>You've found the right place! Checkout my collection of cafes with data on power socket availability, wifi speed and coffee quality.</p>
+        <form method=post enctype=multipart/form-data>
+          <input type=file name=file>
+          <input type=submit value=Upload>
+        </form>
+    </div>
+</div>
+
+{% endblock %}
